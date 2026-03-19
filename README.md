@@ -2,6 +2,9 @@
 
 A complete end-to-end UI/UX design project built using Figma, focusing on improving the user experience of healthcare services like doctor booking, health tracking, and profile management.
 
+ **Live Prototype:** 
+
+ https://www.figma.com/proto/nTOzNoGMhG9EMFFeGp4mD8/Healthcare-App?node-id=0-1&t=hOC8wNoDrsz35jKj-1
 ---
 
 ## 🚀 Problem Statement
@@ -81,7 +84,7 @@ Focused on:
 
 🔗 **Live Prototype:** 
 
-[View Here] == https://www.figma.com/proto/nTOzNoGMhG9EMFFeGp4mD8/Healthcare-App?node-id=0-1&t=hOC8wNoDrsz35jKj-1
+[View Interactive Prototype] (https://www.figma.com/proto/nTOzNoGMhG9EMFFeGp4mD8/Healthcare-App?node-id=0-1&t=hOC8wNoDrsz35jKj-1)
 
 ## 📌 Key Learnings
 
