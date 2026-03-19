@@ -1,12 +1,10 @@
 # 🏥 Healthcare Mobile App UI/UX Case Study
 
-A complete end-to-end UI/UX design project built using Figma, focusing on improving the user experience of healthcare services like doctor booking, health tracking, and profile management.
+🔗 **Live Prototype:**  
+👉 https://www.figma.com/proto/nTOzNoGMhG9EMFFeGp4mD8/Healthcare-App?node-id=0-1&t=hOC8wNoDrsz35jKj-1
 
- **Live Prototype:** 
-
- https://www.figma.com/proto/nTOzNoGMhG9EMFFeGp4mD8/Healthcare-App?node-id=0-1&t=hOC8wNoDrsz35jKj-1
+A complete end-to-end UI/UX design project built using Figma
 ---
-
 ## 🚀 Problem Statement
 
 Users often face difficulties in:
